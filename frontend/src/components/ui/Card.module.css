@@ -1,0 +1,31 @@
+.card {
+  border-radius: var(--radius-lg);
+  transition: box-shadow 0.2s;
+}
+
+.elevated {
+  background-color: var(--color-bg-elevated);
+  box-shadow: var(--shadow-md);
+}
+
+.outlined {
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+}
+
+.flat {
+  background-color: var(--color-bg-muted);
+}
+
+.pad-none {
+  padding: 0;
+}
+.pad-sm {
+  padding: var(--space-3);
+}
+.pad-md {
+  padding: var(--space-4);
+}
+.pad-lg {
+  padding: var(--space-6);
+}
